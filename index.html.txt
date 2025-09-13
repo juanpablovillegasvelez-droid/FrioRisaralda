@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Frío Risaralda - Tu Solución Experta en Línea Blanca</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: #004d99;
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+        header p.subtitle {
+            font-size: 1.2em;
+            margin-top: 5px;
+            font-weight: 300;
+        }
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 20px 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #004d99;
+            border-bottom: 3px solid #004d99;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .welcome-message {
+            font-size: 1.1em;
+            line-height: 1.5em;
+            margin-bottom: 20px;
+        }
+        .cta {
+            background: #007acc;
+            color: white;
+            font-weight: bold;
+            padding: 15px;
+            text-align: center;
+            border-radius: 6px;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+        .contact-phone {
+            font-size: 1.4em;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .contact-phone span {
+            font-weight: bold;
+        }
+        ul.services-list, ul.brands-list, ul.other-services {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul.services-list li, ul.brands-list li, ul.other-services li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        ul.services-list li::before, ul.brands-list li::before, ul.other-services li::before {
+            content: "✔";
+            color: #007acc;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .logos-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .logo-item {
+            width: 100px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            box-shadow: 0 0 5px rgba(0,0,0,0.05);
+        }
+        .logo-item img {
+            max-height: 50px;
+            max-width: 90px;
+            object-fit: contain;
+        }
+        .important-note {
+            background: #ffefc1;
+            border-left: 6px solid #ffb700;
+            padding: 10px 15px;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #665500;
+        }
+        .faq-item {
+            margin-bottom: 15px;
+        }
+        .faq-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #004d99;
+        }
+        footer {
+            background: #004d99;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 0.9em;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        @media (max-width: 600px) {
+            .logos-container {
+                justify-content: flex-start;
+            }
+            .logo-item {
+                width: 80px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frío Risaralda</h1>
+        <p class="subtitle">Tu Solución Experta en Línea Blanca</p>
+    </header>
+    <main>
+        <section>
+            <p class="welcome-message">
+                "En Frío Risaralda, somos especialistas en la reparación y mantenimiento de neveras, nevecones, aires acondicionados, lavadoras, y estufas a gas y eléctricas. Ofrecemos un servicio a domicilio rápido, confiable y con la calidad que solo un equipo de expertos te puede dar. ¡Tu tranquilidad es nuestra prioridad!"
+            </p>
+            <div class="cta">¿Tu electrodoméstico no funciona bien? ¡No esperes más!</div>
+            <p class="contact-phone">📞 <span>310 416 2721</span> (también disponible por WhatsApp)</p>
+        </section>
+
+        <section>
+            <h2>Nuestros Servicios Profesionales</h2>
+            <p>
+                En Frío Risaralda, nos dedicamos a ofrecer un servicio integral para la reparación y mantenimiento de tus equipos de línea blanca. Contamos con la experiencia y las herramientas necesarias para resolver cualquier problema.
+            </p>
+            <h3>Servicios de Reparación y Mantenimiento:</h3>
+            <ul class="services-list">
+                <li>Neveras y Nevecones: Reparación y mantenimiento de todas las marcas.</li>
+                <li>Aires Acondicionados: Instalación, reparación y mantenimiento.</li>
+                <li>Lavadoras: Reparación de lavadoras de carga frontal y superior.</li>
+                <li>Estufas: Reparación de estufas a gas y eléctricas.</li>
+            </ul>
+
+            <h3>Listado de marcas de neveras:</h3>
+            <ul class="brands-list">
+                <li>Reparación de neveras LG</li>
+                <li>Reparación de neveras Samsung</li>
+                <li>Reparación de neveras Whirlpool</li>
+                <li>Reparación de neveras Haceb</li>
+                <li>Reparación de neveras Mabe</li>
+                <li>Reparación de neveras Kalley</li>
+                <li>Reparación de neveras Abba</li>
+                <li>Reparación de neveras Challenger</li>
+                <li>Reparación de neveras centrales</li>
+                <li>Reparación de neveras Electrolux</li>
+                <li>Reparación de neveras Panasonic</li>
+                <li>Reparación de neveras General Electric</li>
+                <li>Reparación de neveras Frigidaire</li>
+                <li>Reparación de neveras Indurama</li>
+                <li>Reparación de neveras Hisense</li>
+                <li>Reparación de neveras Hyundai</li>
+            </ul>
+
+            <div class="logos-container" aria-label="Logos de marcas de neveras">
+                <div class="logo-item" title="LG">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/LG_logo_%282015%29.svg/120px-LG_logo_%282015%29.svg.png" alt="Logo LG" />
+                </div>
+                <div class="logo-item" title="Samsung">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Samsung_Logo.svg/120px-Samsung_Logo.svg.png" alt="Logo Samsung" />
+                </div>
+                <div class="logo-item" title="Whirlpool">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Whirlpool_logo.svg/120px-Whirlpool_logo.svg.png" alt="Logo Whirlpool" />
+                </div>
+                <div class="logo-item" title="Haceb">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Haceb_logo.svg/120px-Haceb_logo.svg.png" alt="Logo Haceb" />
+                </div>
+                <div class="logo-item" title="Mabe">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mabe_logo.svg/120px-Mabe_logo.svg.png" alt="Logo Mabe" />
+                </div>
+                <div class="logo-item" title="Kalley">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Kalley_logo.svg/120px-Kalley_logo.svg.png" alt="Logo Kalley" />
+                </div>
+                <div class="logo-item" title="Abba">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Abba_logo.svg/120px-Abba_logo.svg.png" alt="Logo Abba" />
+                </div>
+                <div class="logo-item" title="Challenger">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Challenger_logo.svg/120px-Challenger_logo.svg.png" alt="Logo Challenger" />
+                </div>
+                <div class="logo-item" title="Electrolux">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Electrolux_logo.svg/120px-Electrolux_logo.svg.png" alt="Logo Electrolux" />
+                </div>
+                <div class="logo-item" title="Panasonic">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Panasonic_logo.svg/120px-Panasonic_logo.svg.png" alt="Logo Panasonic" />
+                </div>
+                <div class="logo-item" title="General Electric">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/General_Electric_logo.svg/120px-General_Electric_logo.svg.png" alt="Logo General Electric" />
+                </div>
+                <div class="logo-item" title="Frigidaire">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Frigidaire_logo.svg/120px-Frigidaire_logo.svg.png" alt="Logo Frigidaire" />
+                </div>
+                <div class="logo-item" title="Indurama">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Indurama_logo.svg/120px-Indurama_logo.svg.png" alt="Logo Indurama" />
+                </div>
+                <div class="logo-item" title="Hisense">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hisense_logo.svg/120px-Hisense_logo.svg.png" alt="Logo Hisense" />
+                </div>
+                <div class="logo-item" title="Hyundai">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_logo.svg/120px-Hyundai_logo.svg.png" alt="Logo Hyundai" />
+                </div>
+            </div>
+
+            <h3>Otros Servicios:</h3>
+            <ul class="other-services">
+                <li>Cambios de compresores y motores</li>
+                <li>Servicios de pintura</li>
+                <li>Instalaciones</li>
+                <li>Asesoramiento técnico</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Compromiso y Calidad en Cada Servicio</h2>
+            <p>
+                "Cuando eliges a Frío Risaralda, estás eligiendo profesionalismo, experiencia y un servicio con un valor real."
+            </p>
+            <ul>
+                <li><strong>Técnicos Certificados:</strong> Todos nuestros técnicos son profesionales egresados del SENA. Su conocimiento y experiencia garantizan diagnósticos precisos y reparaciones duraderas.</li>
+                <li><strong>Servicio a Domicilio y Transparencia:</strong> Para tu comodidad, el servicio es a domicilio. El costo de la revisión técnica es de $25.000. Sin embargo, este valor <strong>NO</strong> se cobra si decides realizar la reparación con nosotros.</li>
+                <li><strong>Garantía Total:</strong> Ofrecemos una garantía completa en todas nuestras reparaciones. Nos aseguramos de que cada trabajo quede en perfectas condiciones.</li>
+                <li><strong>Compromiso con el Medio Ambiente:</strong> Nos enorgullece trabajar de forma responsable, utilizando prácticas y procesos que minimizan el impacto ambiental.</li>
+            </ul>
+            <p class="important-note">
+                Aviso importante: Los sábados no agendamos nuevas citas. Este día está reservado para finalizar los trabajos y servicios ya programados.
+            </p>
+        </section>
+
+        <section>
+            <h2>Resolviendo tus Dudas</h2>
+            <p>"Estas son algunas de las preguntas más comunes que recibimos. Si no encuentras la respuesta que buscas, ¡no dudes en contactarnos!"</p>
+            <div class="faq-item">
+                <strong>¿Por qué mi nevera No Frost se congela por dentro?</strong>
+                <p>Una nevera No Frost no debería formar hielo. Las causas suelen ser una puerta mal cerrada, sellos de goma desgastados o una obstrucción en el desagüe. Si ya verificaste estos puntos, es mejor contactar a un técnico.</p>
+            </div>
+            <div class="faq-item">
+                <strong>¿Mi electrodoméstico hace un ruido extraño?</strong>
+                <p>Los ruidos pueden ser causados por el compresor, el ventilador o piezas sueltas. Un diagnóstico profesional es necesario para identificar la causa exacta.</p>
+            </div>
+            <div class="faq-item">
+                <strong>¿Qué áreas cubren con sus servicios?</strong>
+                <p>Atendemos toda el área metropolitana de Pereira, Dosquebradas y La Virginia, además de los municipios de Santa Rosa de Cabal y Chinchiná.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contáctanos Hoy</h2>
+            <p>"¿Listo para agendar tu servicio? Llámanos, escríbenos o visítanos. ¡Estamos aquí para ayudarte!"</p>
+            <p class="contact-phone">Teléfono y WhatsApp: <span>310 416 2721</span></p>
+            <p><strong>Dirección del Taller:</strong> Calle 14 #23-13, La Sultana, Manzana 18, Casa 20, Dosquebradas, Piso 1.</p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.1234567890123!2d-75.666666!3d4.816666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f8a1234567890%3A0xabcdef1234567890!2sCalle%2014%20%2323-13%2C%20Dosquebradas%2C%20Risaralda!5e0!3m2!1ses!2sco!4v1687000000000!5m2!1ses!2sco" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="Ubicación del taller Frío Risaralda en Dosquebradas">
+            </iframe>
+        </section>
+    </main>
+    <footer>
+        &copy; 2024 Frío Risaralda - Todos los derechos reservados.
+    </footer>
+</body>
+</html>
